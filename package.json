@@ -1,0 +1,5 @@
+{
+	"name": "poc-monorepo",
+	"scripts": {},
+	"packageManager": "pnpm@10.15.1"
+}
